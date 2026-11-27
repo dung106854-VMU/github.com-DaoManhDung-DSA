@@ -99,7 +99,7 @@ void in(Data x){
 void processList(LList L){
     Node *pp = L.pHead;
     while( pp != NULL ){
-        	in(pp->infor); //in d? li?u trong node 
+        	in(pp->infor);
         	pp = pp->link;
     	}
 }
